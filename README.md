@@ -10,6 +10,12 @@
 
 [中文版](./README.zh.md) · [Contributing](./CONTRIBUTING.md) · [Skill Tree](./docs/skill-tree.md) · [Philosophy](./docs/philosophy.md)
 
+## Quick Start
+
+**[Try the first question: What would convince you that Bob understands his work?](./skills/critical-thinking/exercises/exercise-03-independent-judgment.md)** Write down your answer, then invite the coach to ask one question. In a week you'll try a different case before revisiting today's answer.
+
+You can start this exercise on its own or follow the [full critical thinking module](./skills/critical-thinking/README.md).
+
 ---
 
 ## Why SkillForge?
@@ -73,29 +79,6 @@ Core Skills
 ```
 
 Full interactive skill tree: [docs/skill-tree.md](./docs/skill-tree.md)
-
----
-
-## Quick Start
-
-Pick a skill, follow the path, graduate.
-
-**Example: Start with Critical Thinking**
-
-```
-skills/critical-thinking/
-├── README.md          ← Start here
-├── prompts/
-│   ├── 01-self-assessment.md
-│   ├── 02-identify-assumptions.md
-│   ├── 03-steelman-practice.md
-│   └── 04-socratic-dialogue.md
-└── exercises/
-    ├── exercise-01.md
-    └── exercise-02.md
-```
-
-Open any prompt file, paste it into your preferred AI (Claude, GPT-4, Gemini, etc.), and follow the instructions.
 
 ---
 

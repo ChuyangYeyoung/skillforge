@@ -6,6 +6,12 @@
 
 [English](./README.md) · [贡献指南](./CONTRIBUTING.zh.md) · [技能图谱](./docs/skill-tree.md) · [设计哲学](./docs/philosophy.md)
 
+## 快速开始
+
+**[试做第一题：怎样判断 Bob 是否理解自己的研究？](./skills/critical-thinking/exercises/zh/exercise-03-independent-judgment.zh.md)** 先写下你的判断，再请教练追问一次。一周后，先独立做一道新题，再回头看今天的答案。
+
+这道题可以单独做。想按顺序学习，可以从[批判性思维完整模块](./skills/critical-thinking/README.zh.md)开始。
+
 ---
 
 ## 为什么做 SkillForge？
@@ -69,29 +75,6 @@ SkillForge 的每个技能模块都有**"毕业条件"** —— 当你真正内�
 ```
 
 完整技能图谱：[docs/skill-tree.md](./docs/skill-tree.md)
-
----
-
-## 快速开始
-
-选择一项技能，沿路径学习，达到毕业条件。
-
-**示例：从批判性思维开始**
-
-```
-skills/critical-thinking/
-├── README.md          ← 从这里开始
-├── prompts/
-│   ├── 01-自我评估.md
-│   ├── 02-识别假设.md
-│   ├── 03-钢人论证练习.md
-│   └── 04-苏格拉底对话.md
-└── exercises/
-    ├── 练习01.md
-    └── 练习02.md
-```
-
-打开任意 prompt 文件，粘贴到你常用的 AI（Claude、GPT-4、Gemini 等），按说明操作即可。
 
 ---
 

@@ -77,6 +77,7 @@ Step 6: Graduation Assessment
 |------|------------|-------------|
 | [exercise-01-news-analysis.md](./exercises/exercise-01-news-analysis.md) | Beginner | Analyze a news article for hidden assumptions |
 | [exercise-02-argument-reconstruction.md](./exercises/exercise-02-argument-reconstruction.md) | Intermediate | Reconstruct and steelman a position you disagree with |
+| [What would convince you that Bob understands his work?](./exercises/exercise-03-independent-judgment.md) | Beginner | Make a judgment, respond to one challenge, then try a fresh case a week later. You can start here. |
 
 ---
 

@@ -39,16 +39,16 @@ AI 让这一点变得既更容易，也更危险。更容易，是因为你现�
 ## 学习路径
 
 ```
-第一步：自我评估（prompts/01-self-assessment.zh.md）
+第一步：自我评估（prompts/zh/01-self-assessment.zh.md）
   └── 了解你的起点
 
-第二步：发现假设（prompts/02-identify-assumptions.zh.md）
+第二步：发现假设（prompts/zh/02-identify-assumptions.zh.md）
   └── 学会看到论点中默认的前提
 
-第三步：钢人论证（prompts/03-steelman.zh.md）
+第三步：钢人论证（prompts/zh/03-steelman.zh.md）
   └── 练习以最强形式呈现对立观点
 
-第四步：苏格拉底对话（prompts/04-socratic-dialogue.zh.md）
+第四步：苏格拉底对话（prompts/zh/04-socratic-dialogue.zh.md）
   └── 让 AI 反过来挑战你的推理
 
 第五步：独立练习（exercises/）
@@ -64,10 +64,10 @@ AI 让这一点变得既更容易，也更危险。更容易，是因为你现�
 
 | 文件 | 目的 | 使用时机 |
 |------|------|----------|
-| [01-self-assessment.zh.md](./prompts/01-self-assessment.zh.md) | 评估你的当前水平 | 第一天 |
-| [02-identify-assumptions.zh.md](./prompts/02-identify-assumptions.zh.md) | 学会发现隐含假设 | 第一周 |
-| [03-steelman.zh.md](./prompts/03-steelman.zh.md) | 练习对对立观点进行钢人论证 | 第 1–2 周 |
-| [04-socratic-dialogue.zh.md](./prompts/04-socratic-dialogue.zh.md) | 让 AI 挑战你自己的推理 | 第 2–3 周 |
+| [01-self-assessment.zh.md](./prompts/zh/01-self-assessment.zh.md) | 评估你的当前水平 | 第一天 |
+| [02-identify-assumptions.zh.md](./prompts/zh/02-identify-assumptions.zh.md) | 学会发现隐含假设 | 第一周 |
+| [03-steelman.zh.md](./prompts/zh/03-steelman.zh.md) | 练习对对立观点进行钢人论证 | 第 1–2 周 |
+| [04-socratic-dialogue.zh.md](./prompts/zh/04-socratic-dialogue.zh.md) | 让 AI 挑战你自己的推理 | 第 2–3 周 |
 
 ---
 
@@ -75,8 +75,9 @@ AI 让这一点变得既更容易，也更危险。更容易，是因为你现�
 
 | 文件 | 难度 | 说明 |
 |------|------|------|
-| [exercise-01-news-analysis.zh.md](./exercises/exercise-01-news-analysis.zh.md) | 入门级 | 分析一篇新闻文章的隐含假设 |
-| [exercise-02-argument-reconstruction.zh.md](./exercises/exercise-02-argument-reconstruction.zh.md) | 中级 | 重构并钢人化一个你不认同的立场 |
+| [exercise-01-news-analysis.zh.md](./exercises/zh/exercise-01-news-analysis.zh.md) | 入门级 | 分析一篇新闻文章的隐含假设 |
+| [exercise-02-argument-reconstruction.zh.md](./exercises/zh/exercise-02-argument-reconstruction.zh.md) | 中级 | 重构并钢人化一个你不认同的立场 |
+| [怎样判断 Bob 是否理解自己的研究？](./exercises/zh/exercise-03-independent-judgment.zh.md) | 入门级 | 可从这道题开始。先独立判断，再回应一次追问，一周后换个情境重试。 |
 
 ---
 
