@@ -10,6 +10,14 @@
 
 [中文版](./README.zh.md) · [Contributing](./CONTRIBUTING.md) · [Skill Tree](./docs/skill-tree.md) · [Philosophy](./docs/philosophy.md)
 
+## Quick Start
+
+**[See which skills to practice when you use AI](./docs/ai-user-skills.md).** The guide shows how to spot gaps in setting criteria, noticing missing information, revising a judgment against evidence, estimating your confidence, and working independently on a different task.
+
+For personal feedback, paste this at the end of an AI conversation where you worked on a real task:
+
+> Look at my own contributions to this conversation. Identify the skill I would benefit most from practicing. Quote something I said or point to a decision I made, and suggest one thing I could do differently next time. Say when the evidence is too thin. Skip the quiz.
+
 ---
 
 ## Why SkillForge?
@@ -32,7 +40,7 @@ Every module in SkillForge has a **graduation condition** — a point at which y
 
 ## How It Works
 
-Each skill module contains:
+Each skill module, including [critical thinking](./skills/critical-thinking/README.md), contains:
 
 1. **Learning Objectives** — what you'll be able to do after completion
 2. **Prerequisites** — what you need to know first
@@ -73,29 +81,6 @@ Core Skills
 ```
 
 Full interactive skill tree: [docs/skill-tree.md](./docs/skill-tree.md)
-
----
-
-## Quick Start
-
-Pick a skill, follow the path, graduate.
-
-**Example: Start with Critical Thinking**
-
-```
-skills/critical-thinking/
-├── README.md          ← Start here
-├── prompts/
-│   ├── 01-self-assessment.md
-│   ├── 02-identify-assumptions.md
-│   ├── 03-steelman-practice.md
-│   └── 04-socratic-dialogue.md
-└── exercises/
-    ├── exercise-01.md
-    └── exercise-02.md
-```
-
-Open any prompt file, paste it into your preferred AI (Claude, GPT-4, Gemini, etc.), and follow the instructions.
 
 ---
 
