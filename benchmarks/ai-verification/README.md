@@ -1,6 +1,6 @@
 # Checking an AI recommendation · Chinese pilot
 
-The guided group verified 17 of 72 decisions and the open-review group verified 18 of 72. [Pilot results and examples](RESULTS.md) · [Per-case scores](pilot-scores.csv)
+This pilot evaluated the optional exercises. The guided group verified 17 of 72 decisions and the open-review group verified 18 of 72. Feedback on a user's existing work has not been evaluated by this pilot. [Pilot results and examples](RESULTS.md) · [Per-case scores](pilot-scores.csv)
 
 The trial compares the [guided exercise](../../skills/critical-thinking/exercises/zh/exercise-04-check-a-recommendation.zh.md) with an open review of the same recommendation, records and worked arithmetic. Both arms write an initial answer, inspect the record, receive a single follow-up question, write a revision and complete the [repair-desk case](../../skills/critical-thinking/exercises/zh/exercise-04-transfer.zh.md). In the guided arm, the return case comes before review. In the comparison arm it comes after review. The estimate applies to this combination of changes.
 

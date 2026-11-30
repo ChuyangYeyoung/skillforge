@@ -12,11 +12,11 @@
 
 ## Quick Start
 
-**[Try the first question: What would convince you that Bob understands his work?](./skills/critical-thinking/exercises/exercise-03-independent-judgment.md)** Write down your answer, then invite the coach to ask one question. In a week you'll try a different case before revisiting today's answer.
+**[See which skills to practice when you use AI](./docs/ai-user-skills.md).** The guide shows how to spot gaps in setting criteria, noticing missing information, revising a judgment against evidence, estimating your confidence, and working independently on a different task.
 
-You can start this exercise on its own or follow the [full critical thinking module](./skills/critical-thinking/README.md).
+For personal feedback, paste this at the end of an AI conversation where you worked on a real task:
 
-**[Would you sign this AI recommendation?](./skills/critical-thinking/exercises/exercise-04-check-a-recommendation.md)** Make a funding decision and check it against the original records. The [five-skill guide](./docs/ai-user-skills.md) helps you choose what to practice next.
+> Look at my own contributions to this conversation. Identify the skill I would benefit most from practicing. Quote something I said or point to a decision I made, and suggest one thing I could do differently next time. Say when the evidence is too thin. Skip the quiz.
 
 ---
 
@@ -40,7 +40,7 @@ Every module in SkillForge has a **graduation condition** — a point at which y
 
 ## How It Works
 
-Each skill module contains:
+Each skill module, including [critical thinking](./skills/critical-thinking/README.md), contains:
 
 1. **Learning Objectives** — what you'll be able to do after completion
 2. **Prerequisites** — what you need to know first

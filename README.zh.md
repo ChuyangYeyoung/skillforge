@@ -8,11 +8,11 @@
 
 ## 快速开始
 
-**[试做第一题：怎样判断 Bob 是否理解自己的研究？](./skills/critical-thinking/exercises/zh/exercise-03-independent-judgment.zh.md)** 先写下你的判断，再请教练追问一次。一周后，先独立做一道新题，再回头看今天的答案。
+**[看看使用 AI 时，自己最需要练什么](./docs/ai-user-skills.zh.md)**。这份指南列出五项能力的常见薄弱表现：定标准、发现缺失信息、用证据修正判断、估准自己的把握，以及换个任务还能独立做。
 
-这道题可以单独做。想按顺序学习，可以从[批判性思维完整模块](./skills/critical-thinking/README.zh.md)开始。
+想知道哪项和你有关，把下面这句话发在一段做过实际工作的 AI 对话末尾：
 
-**[你会签字同意这份 AI 建议吗？](./skills/critical-thinking/exercises/zh/exercise-04-check-a-recommendation.zh.md)** 作一次拨款决定，再亲手查原始记录。[五项能力指南](./docs/ai-user-skills.zh.md)帮你选出下次值得单练的环节。
+> 回看这段对话中我自己的做法，指出最值得练的能力。引用我的一句话或一个决定，说明下次工作时可以怎么做。看不出来的就直说，不用给我出题。
 
 ---
 
@@ -36,7 +36,7 @@ SkillForge 的每个技能模块都有**"毕业条件"** —— 当你真正内�
 
 ## 工作方式
 
-每个技能模块包含：
+[批判性思维](./skills/critical-thinking/README.zh.md)等技能模块包含：
 
 1. **学习目标** — 完成后你能做什么
 2. **前置知识** — 需要先掌握什么
