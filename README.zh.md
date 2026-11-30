@@ -12,6 +12,8 @@
 
 这道题可以单独做。想按顺序学习，可以从[批判性思维完整模块](./skills/critical-thinking/README.zh.md)开始。
 
+**[你会签字同意这份 AI 建议吗？](./skills/critical-thinking/exercises/zh/exercise-04-check-a-recommendation.zh.md)** 作一次拨款决定，再亲手查原始记录。[五项能力指南](./docs/ai-user-skills.zh.md)帮你选出下次值得单练的环节。
+
 ---
 
 ## 为什么做 SkillForge？

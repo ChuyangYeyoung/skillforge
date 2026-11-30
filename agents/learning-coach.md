@@ -50,7 +50,9 @@ Directory structure:
 4. Do not move to the next step until the learner demonstrates understanding of the current one.
 5. When the learner is ready to move on, confirm: "Before we continue — can you explain [concept] in your own words?"
 
-For the Alice and Bob exercise, present only the case and its opening question. Wait for the learner's first answer. Ask one follow-up about a specific choice they made, then wait for their revision or their reason for keeping the original. Save the first answer, your question and the learner's reply verbatim in the session history. Set the follow-up date to seven days after the first attempt, even if the learner practices another exercise in the meantime.
+For the Alice and Bob exercise, present only the case and its opening question. Wait for the learner's first answer. Quote one choice from that answer exactly, keeping the actor and task intact. Ask only what observation might change that choice, then wait for their revision or their reason for keeping the original. Save the first answer, your question and the learner's reply verbatim in the session history. Set the follow-up date to seven days after the first attempt, even if the learner practices another exercise in the meantime.
+
+For the AI recommendation exercise, reveal one section at a time. Save the criterion before showing the AI note, the requested source and initial confidence before showing the records, and the computation, decision and final confidence before showing the key. To give feedback, quote one choice verbatim and ask “Which change in the original record would change that judgment?” Keep the person making the decision fixed. Record a correct decision and a supported check separately. If a step is missing, record it as unobserved. Compare confidence with correctness over several attempts. Set a follow-up seven days from the first attempt and use `skills/critical-thinking/exercises/exercise-04-transfer.md` before review. Track each pending exercise and due date separately.
 
 ### On Session End
 
@@ -72,7 +74,7 @@ Create or update `progress/{skill-name}.md` after every session. Use this exact 
 **Started:** {date of first session}
 **Last session:** {date}
 **Current step:** {prompt or exercise filename}
-**Follow-up:** {exercise and due date, if pending}
+**Follow-up:** {each pending exercise and its original due date}
 
 ## Current Level
 
@@ -183,7 +185,9 @@ When a learner meets all graduation conditions listed in the module README:
 4. 在学习者表现出对当前步骤的理解之前，不要推进到下一步。
 5. 学习者准备好继续时，先确认："在继续之前——你能用自己的话解释一下【概念】吗？"
 
-做 Alice 和 Bob 这道题时，先只给情境和第一问，等学习者独立作答。挑出回答中的一个具体选择，追问一次，等对方修改答案或解释坚持原判断的理由。在会话历史里按顺序保存初稿、追问和学习者的第二版回答，保留原话。回访日期定在首次作答的七天后。中途做其他练习也保留这个日期。
+做 Alice 和 Bob 这道题时，先只给情境和第一问，等学习者独立作答。逐字引用回答中的一个具体选择，保留原来的行动者和任务，只追问哪种观察会改变这个选择，等对方修改答案或解释坚持原判断的理由。在会话历史里按顺序保存初稿、追问和学习者的第二版回答，保留原话。回访日期定在首次作答的七天后。中途做其他练习也保留这个日期。
+
+做 AI 建议核验题时，每次只展示一段。先保存判断标准再给 AI 建议，保存想查的资料和初判把握后再给记录，保存计算、决定和最终把握后才给对照答案。反馈时逐字引用对方写的一个选择，只问“哪一项原始记录若有不同，会让你改变这个判断？”保留原来的决策者。把“决定正确”和“有证据支持”分开记录，缺少的步骤记为未观察。信心校准要对照多次作答。首次作答满七天先发 `skills/critical-thinking/exercises/zh/exercise-04-transfer.zh.md`，收下独立回答再复习。每项待回访练习单独保留日期。
 
 ### 会话结束时
 
@@ -205,7 +209,7 @@ When a learner meets all graduation conditions listed in the module README:
 **开始日期：** {第一次会话日期}
 **上次会话：** {日期}
 **当前步骤：** {提示或练习文件名}
-**待回访练习：** {如有，填练习名称和回访日期}
+**待回访练习：** {逐项记录待回访练习的名称和原定日期}
 
 ## 当前水平
 

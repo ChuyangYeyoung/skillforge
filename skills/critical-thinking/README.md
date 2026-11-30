@@ -78,6 +78,9 @@ Step 6: Graduation Assessment
 | [exercise-01-news-analysis.md](./exercises/exercise-01-news-analysis.md) | Beginner | Analyze a news article for hidden assumptions |
 | [exercise-02-argument-reconstruction.md](./exercises/exercise-02-argument-reconstruction.md) | Intermediate | Reconstruct and steelman a position you disagree with |
 | [What would convince you that Bob understands his work?](./exercises/exercise-03-independent-judgment.md) | Beginner | Make a judgment, respond to one challenge, then try a fresh case a week later. You can start here. |
+| [Verify an AI recommendation](./exercises/exercise-04-check-a-recommendation.md) | Beginner | Set a criterion, request evidence, check the records and track confidence. Return in a week for an independent decision. |
+
+[Five skills and evidence behind this exercise](../../docs/ai-user-skills.md)
 
 ---
 
@@ -89,6 +92,8 @@ Step 6: Graduation Assessment
 | **Steelmanning** | Strawmans opposing views | Can represent opposing view accurately | Represents opposing view more charitably than most proponents | Can strengthen opposing arguments beyond how they were originally stated |
 | **Causal reasoning** | Frequently confuses correlation with causation | Recognizes the distinction when prompted | Consistently applies the distinction independently | Identifies subtle confounds and alternative explanations |
 | **Self-awareness** | Unaware of own biases | Acknowledges biases exist but can't spot them | Catches own biases during reflection | Notices biases as they form in real time |
+
+For the AI recommendation exercise, keep one decision with its original criterion, source check and confidence estimate. After the independent follow-up, use the [five-skill guide](../../docs/ai-user-skills.md) to choose the next skill to practice.
 
 ---
 

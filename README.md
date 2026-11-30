@@ -16,6 +16,8 @@
 
 You can start this exercise on its own or follow the [full critical thinking module](./skills/critical-thinking/README.md).
 
+**[Would you sign this AI recommendation?](./skills/critical-thinking/exercises/exercise-04-check-a-recommendation.md)** Make a funding decision and check it against the original records. The [five-skill guide](./docs/ai-user-skills.md) helps you choose what to practice next.
+
 ---
 
 ## Why SkillForge?
